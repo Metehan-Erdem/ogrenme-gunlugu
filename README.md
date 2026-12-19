@@ -3,4 +3,4 @@ Bu depoda yeni öğrendiğim teknik konuları, kısa açıklamalar ve somut örn
 ## Notlar
 | Tarih | Konu | Not dosyası |
 |---|---|---|
-| 19.12.2026 | GitHub'da dallanma ve pull request iş akışı | [github/branch-ve-pr.md] (github/branch-ve-pr.md) |
+| 19.12.2026 | GitHub'da dallanma ve pull request iş akışı | [github/branch-ve-pr.md](github/branch-ve-pr.md) |
